@@ -1,0 +1,140 @@
+
+
+/* ================= Heading ================= */
+
+header > h1{
+    background-image:url(images/strawberry-header.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    margin-top:auto;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    text-shadow: 2px 2px 4px white;
+}
+
+header > nav {
+display:flex;
+justify-content: space-evenly;
+padding: 5px 30px;
+background-color:#cecef2;
+width: auto;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+
+}
+
+header > p{
+ text-align: center;
+ background-color:  rgb(238, 249, 185);
+}
+
+p{
+    margin: 2% 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  
+}
+
+#about p{
+    text-align: center;
+}
+
+header a {
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+nav a:hover {
+    color:rgb(244, 0, 154);
+}
+
+.heading {
+    text-align: center;
+    text-decoration: wavy underline grey;
+    padding: 10px;
+    background-image: url(images/white-bgorglong.jpg);
+    background-color:  #f2cee6;
+    font-size: 14px;
+    margin: 5% 0;
+    color: #42034f;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0%;
+    z-index: 10;
+
+}
+i {
+    color:rgb(244, 0, 154);
+}
+/* ================= Sub-Heading ================= */
+b {
+    color: #00003d;
+    text-decoration: dotted underline black;
+}
+/* ================= Images ================= */
+ img{
+    display: inline-block;
+    width: 35%;
+    padding-left: 30%;
+    margin: auto;
+ }
+
+ /* ================= Body ================= */
+body{
+   cursor:default;
+   border: 2px dashed rgb(202, 231, 77);
+
+   background-color:cornsilk;
+}
+ul b{
+      background-color: #cecef2; 
+      /* #04301e; */
+      padding: 8px;
+      
+}
+/* ================= Contact secction ================= */
+#contact{
+    text-align:center;
+    margin: 5% 0;
+
+}
+#contact a{
+    text-decoration: none;
+    color: #00003d;
+}
+
+#contact a:hover {
+    color:rgb(244, 0, 154);
+    text-decoration:line-through;
+}
+#contact b{
+padding: 5px 30px;
+background-color:#cecef2;
+width: auto;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.bow {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 80px;
+  z-index: 15;
+}
+
+/* ================= Footer ================= */
+footer {
+    background-image: url(images/hello-kittyorg.jpg);
+    background-size:contain;
+    background-position: center;
+    text-align: center;
+    padding: 15px;
+
+    margin-top: 3%;
+   /*background-color: #cecef2;*/
+    font-size: 20px;
+    color: #42034f;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
